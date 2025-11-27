@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="QuadraticSolver.Tests/QuadraticSolver.Tests.csproj" />
+  <Project Path="QuadraticSolver/QuadraticSolver.csproj" />
+</Solution>

@@ -1,0 +1,14 @@
+C:\Users\CEM\QuadraticSolution\QuadraticSolver\bin\Debug\net10.0\QuadraticSolver.exe
+C:\Users\CEM\QuadraticSolution\QuadraticSolver\bin\Debug\net10.0\QuadraticSolver.deps.json
+C:\Users\CEM\QuadraticSolution\QuadraticSolver\bin\Debug\net10.0\QuadraticSolver.runtimeconfig.json
+C:\Users\CEM\QuadraticSolution\QuadraticSolver\bin\Debug\net10.0\QuadraticSolver.dll
+C:\Users\CEM\QuadraticSolution\QuadraticSolver\bin\Debug\net10.0\QuadraticSolver.pdb
+C:\Users\CEM\QuadraticSolution\QuadraticSolver\obj\Debug\net10.0\QuadraticSolver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CEM\QuadraticSolution\QuadraticSolver\obj\Debug\net10.0\QuadraticSolver.AssemblyInfoInputs.cache
+C:\Users\CEM\QuadraticSolution\QuadraticSolver\obj\Debug\net10.0\QuadraticSolver.AssemblyInfo.cs
+C:\Users\CEM\QuadraticSolution\QuadraticSolver\obj\Debug\net10.0\QuadraticSolver.csproj.CoreCompileInputs.cache
+C:\Users\CEM\QuadraticSolution\QuadraticSolver\obj\Debug\net10.0\QuadraticSolver.dll
+C:\Users\CEM\QuadraticSolution\QuadraticSolver\obj\Debug\net10.0\refint\QuadraticSolver.dll
+C:\Users\CEM\QuadraticSolution\QuadraticSolver\obj\Debug\net10.0\QuadraticSolver.pdb
+C:\Users\CEM\QuadraticSolution\QuadraticSolver\obj\Debug\net10.0\QuadraticSolver.genruntimeconfig.cache
+C:\Users\CEM\QuadraticSolution\QuadraticSolver\obj\Debug\net10.0\ref\QuadraticSolver.dll
